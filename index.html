@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Online Food Ordering</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>🍔 Food Order</h2>
+
+    <input id="restaurantName" placeholder="Enter restaurant name" />
+    <button id="btnOrder">Place Order</button>
+
+    <div class="hint">Try: Pizza Palace, Burger Hub, Taco Town</div>
+
+    <div id="log" class="log"></div>
+
+    <div id="orderInfo" class="order-info hidden">
+      <h3>Order Details</h3>
+      <div><b>Order ID:</b> <span id="orderId">—</span></div>
+      <div><b>Status:</b> <span id="orderStatus">—</span></div>
+      <button id="btnRefresh">Refresh Status</button>
+    </div>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
